@@ -2,10 +2,10 @@
 
 中国 · 企业 IT 运维，正在往综合运维和管理方向走。
 
-平时用 AI Agent 搭自动化工作流，开发一些小工具和小软件，解决自己生活和工作里的小问题。
+平时用 AI Agent 搭自动化工作流，开发一些小工具和应用，解决自己生活和工作里的小问题。
 
 - [明朝时间线](https://github.com/RipWheeler-max/ming-history-timeline)：一条时间线看完明朝近三百年
-- BiliTube：把哔哩哔哩的弹幕搬到 YouTube 同一个视频上看
+- [BiliTube](https://github.com/RipWheeler-max/BiliTube)：把哔哩哔哩的弹幕搬到 YouTube 同一个视频上看
 - X：[@rogue30481577](https://x.com/rogue30481577)
 
 > 快速迭代 · 持续进步 · 深度思考
