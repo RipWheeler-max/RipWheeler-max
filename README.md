@@ -8,6 +8,7 @@
 - [BiliTube](https://github.com/RipWheeler-max/BiliTube)：把哔哩哔哩的弹幕搬到 YouTube 同一个视频上看
 - [ToDoFlow](https://github.com/RipWheeler-max/ToDoFlow)：多级待办应用，支持轻量化 Todo 与十层项目拆分、桌面小窗与离线备份
 - [手势控制宇宙探索器](https://github.com/RipWheeler-max/gesture-universe-explorer)：用摄像头手势在浏览器里旋转、缩放和漫游 3D 太阳系与宇宙
+- [童年的家](https://github.com/RipWheeler-max/childhood-home)：可走进去的 2010 年中原（河南、山东、河北、山西、安徽、陕西等）农村老院三维复原，支持[在线漫游](https://ripwheeler-max.github.io/childhood-home/)
 - X：[@rogue30481577](https://x.com/rogue30481577)
 
 > 快速迭代 · 持续进步 · 深度思考
